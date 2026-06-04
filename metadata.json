@@ -1,0 +1,59 @@
+{
+  "siteId": "pet-medical-basics",
+  "generatedAt": "2026-06-04T11:36:31.477587",
+  "categories": [
+    "beginner-pet-medical-basics",
+    "advanced-pet-medical-basics",
+    "tips-pet-medical-basics",
+    "history-pet-medical-basics",
+    "trending-pet-medical-basics",
+    "tutorials-pet-medical-basics"
+  ],
+  "categoryData": [
+    {
+      "category_slug": "beginner-pet-medical-basics",
+      "category_name": "Beginner Pet Medical Basics"
+    },
+    {
+      "category_slug": "advanced-pet-medical-basics",
+      "category_name": "Advanced Pet Medical Basics"
+    },
+    {
+      "category_slug": "tips-pet-medical-basics",
+      "category_name": "Pet Medical Basics Tips"
+    },
+    {
+      "category_slug": "history-pet-medical-basics",
+      "category_name": "Pet Medical Basics History"
+    },
+    {
+      "category_slug": "trending-pet-medical-basics",
+      "category_name": "Trending Pet Medical Basics"
+    },
+    {
+      "category_slug": "tutorials-pet-medical-basics",
+      "category_name": "Pet Medical Basics Tutorials"
+    }
+  ],
+  "articleCount": 60,
+  "design": {
+    "site_id": "pet-medical-basics",
+    "color_scheme": {
+      "name": "Forest Green",
+      "primary": "#166534",
+      "secondary": "#22c55e",
+      "accent": "#86efac",
+      "background": "#f0fdf4",
+      "text": "#14532d",
+      "light": "#dcfce7"
+    },
+    "font": {
+      "family": "Inter, system-ui, -apple-system, sans-serif",
+      "heading": "Inter",
+      "body": "Inter"
+    },
+    "layout": "topbar",
+    "site_title": "Pet Medical Basics Central",
+    "articles_per_row": 4
+  }
+}

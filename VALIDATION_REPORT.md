@@ -1,0 +1,88 @@
+# Validation Report - pet-medical-basics
+
+Generated: 2026-06-04T11:36:31.477293
+
+## Passed
+
+- ✓ Required file exists: privacy.html
+- ✓ Required file exists: cookie-policy.html
+- ✓ Required file exists: terms.html
+- ✓ Required file exists: ad-policy.html
+- ✓ Required file exists: contact.html
+- ✓ Required file exists: about.html
+- ✓ Required file exists: dmca.html
+- ✓ Required file exists: accessibility.html
+- ✓ Suggested file exists: data-request.html
+- ✓ Suggested file exists: do-not-sell.html
+- ✓ Suggested file exists: third-party-disclosure.html
+- ✓ Suggested file exists: disclaimer.html
+- ✓ Suggested file exists: external-link-policy.html
+- ✓ Suggested file exists: content-policy.html
+- ✓ Suggested file exists: security-policy.html
+- ✓ Suggested file exists: children-privacy.html
+- ✓ Suggested file exists: refund-policy.html
+- ✓ Suggested file exists: faq.html
+- ✓ Suggested file exists: press-kit.html
+- ✓ Suggested file exists: feedback.html
+- ✓ Suggested file exists: code-of-conduct.html
+- ✓ Article word count OK: The Ultimate Guide to Beginner Pet Medical Basics
+- ✓ Article word count OK: Beginner Pet Medical Basics: Everything You Need to Know
+- ✓ Article word count OK: Understanding Beginner Pet Medical Basics
+- ✓ Article word count OK: Beginner Pet Medical Basics Tips and Best Practices
+- ✓ Article word count OK: The History of Beginner Pet Medical Basics
+- ✓ Article word count OK: Beginner Pet Medical Basics in 2026: Current Trends
+- ✓ Article word count OK: Future of Beginner Pet Medical Basics
+- ✓ Article word count OK: Common Mistakes in Beginner Pet Medical Basics
+- ✓ Article word count OK: Beginner Pet Medical Basics for Beginners
+- ✓ Article word count OK: Advanced Beginner Pet Medical Basics Techniques
+- ✓ Article word count OK: The Ultimate Guide to Advanced Pet Medical Basics
+- ✓ Article word count OK: Advanced Pet Medical Basics: Everything You Need to Know
+- ✓ Article word count OK: Understanding Advanced Pet Medical Basics
+- ✓ Article word count OK: Advanced Pet Medical Basics Tips and Best Practices
+- ✓ Article word count OK: The History of Advanced Pet Medical Basics
+- ✓ Article word count OK: Advanced Pet Medical Basics in 2026: Current Trends
+- ✓ Article word count OK: Future of Advanced Pet Medical Basics
+- ✓ Article word count OK: Common Mistakes in Advanced Pet Medical Basics
+- ✓ Article word count OK: Advanced Pet Medical Basics for Beginners
+- ✓ Article word count OK: Advanced Advanced Pet Medical Basics Techniques
+- ✓ Article word count OK: The Ultimate Guide to Pet Medical Basics Tips
+- ✓ Article word count OK: Pet Medical Basics Tips: Everything You Need to Know
+- ✓ Article word count OK: Understanding Pet Medical Basics Tips
+- ✓ Article word count OK: Pet Medical Basics Tips Tips and Best Practices
+- ✓ Article word count OK: The History of Pet Medical Basics Tips
+- ✓ Article word count OK: Pet Medical Basics Tips in 2026: Current Trends
+- ✓ Article word count OK: Future of Pet Medical Basics Tips
+- ✓ Article word count OK: Common Mistakes in Pet Medical Basics Tips
+- ✓ Article word count OK: Pet Medical Basics Tips for Beginners
+- ✓ Article word count OK: Advanced Pet Medical Basics Tips Techniques
+- ✓ Article word count OK: The Ultimate Guide to Pet Medical Basics History
+- ✓ Article word count OK: Pet Medical Basics History: Everything You Need to Know
+- ✓ Article word count OK: Understanding Pet Medical Basics History
+- ✓ Article word count OK: Pet Medical Basics History Tips and Best Practices
+- ✓ Article word count OK: The History of Pet Medical Basics History
+- ✓ Article word count OK: Pet Medical Basics History in 2026: Current Trends
+- ✓ Article word count OK: Future of Pet Medical Basics History
+- ✓ Article word count OK: Common Mistakes in Pet Medical Basics History
+- ✓ Article word count OK: Pet Medical Basics History for Beginners
+- ✓ Article word count OK: Advanced Pet Medical Basics History Techniques
+- ✓ Article word count OK: The Ultimate Guide to Trending Pet Medical Basics
+- ✓ Article word count OK: Trending Pet Medical Basics: Everything You Need to Know
+- ✓ Article word count OK: Understanding Trending Pet Medical Basics
+- ✓ Article word count OK: Trending Pet Medical Basics Tips and Best Practices
+- ✓ Article word count OK: The History of Trending Pet Medical Basics
+- ✓ Article word count OK: Trending Pet Medical Basics in 2026: Current Trends
+- ✓ Article word count OK: Future of Trending Pet Medical Basics
+- ✓ Article word count OK: Common Mistakes in Trending Pet Medical Basics
+- ✓ Article word count OK: Trending Pet Medical Basics for Beginners
+- ✓ Article word count OK: Advanced Trending Pet Medical Basics Techniques
+- ✓ Article word count OK: The Ultimate Guide to Pet Medical Basics Tutorials
+- ✓ Article word count OK: Pet Medical Basics Tutorials: Everything You Need to Know
+- ✓ Article word count OK: Understanding Pet Medical Basics Tutorials
+- ✓ Article word count OK: Pet Medical Basics Tutorials Tips and Best Practices
+- ✓ Article word count OK: The History of Pet Medical Basics Tutorials
+- ✓ Article word count OK: Pet Medical Basics Tutorials in 2026: Current Trends
+- ✓ Article word count OK: Future of Pet Medical Basics Tutorials
+- ✓ Article word count OK: Common Mistakes in Pet Medical Basics Tutorials
+- ✓ Article word count OK: Pet Medical Basics Tutorials for Beginners
+- ✓ Article word count OK: Advanced Pet Medical Basics Tutorials Techniques
+- ✓ Ad configuration validated
